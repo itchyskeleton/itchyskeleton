@@ -1,8 +1,8 @@
 ## Hi there, I'm Nathália 👋
 
-I'm a junior data analyst with a background in Life Sciences and education. I'm always looking for exciting questions that can be answered with data.
+I'm a technology afficionado with an endless curiosity for coding languages and a background in Life Sciences and education. I'm always looking for exciting questions that can be answered with data.
 
-🌱 I'm currently developing my knowledge in data visualization with Python and PowerBI, and in databases with SQL.
+🌱 I'm currently strengthening my knowledge in data visualization with Python and PowerBI, and in databases with SQL.
 
 **Skills**  
 R ⭐⭐⭐⭐⭐  
